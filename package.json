@@ -1,0 +1,28 @@
+{
+    "name": "erc721-nft-collection",
+    "version": "1.0.0",
+    "description": "An ERC-721 compatible NFT contract implementation for a small collection.",
+    "main": "hardhat.config.js",
+    "scripts": {
+      "test": "hardhat test",
+      "compile": "hardhat compile"
+    },
+    "keywords": [
+      "solidity",
+      "hardhat",
+      "erc721",
+      "nft"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+      "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+      "@nomicfoundation/hardhat-ethers": "^3.0.0", 
+      "@nomicfoundation/hardhat-network-helpers": "^1.0.0",
+      "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+      "@openzeppelin/contracts": "^5.0.1",
+      "chai": "^4.2.0",
+      "ethers": "^6.4.0",
+      "hardhat": "^2.19.0"
+    }
+  }
